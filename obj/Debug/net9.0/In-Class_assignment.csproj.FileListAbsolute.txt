@@ -1,0 +1,14 @@
+C:\Users\Jessica L\In-Class_assignment\bin\Debug\net9.0\In-Class_assignment.exe
+C:\Users\Jessica L\In-Class_assignment\bin\Debug\net9.0\In-Class_assignment.deps.json
+C:\Users\Jessica L\In-Class_assignment\bin\Debug\net9.0\In-Class_assignment.runtimeconfig.json
+C:\Users\Jessica L\In-Class_assignment\bin\Debug\net9.0\In-Class_assignment.dll
+C:\Users\Jessica L\In-Class_assignment\bin\Debug\net9.0\In-Class_assignment.pdb
+C:\Users\Jessica L\In-Class_assignment\obj\Debug\net9.0\In-Class_assignment.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Jessica L\In-Class_assignment\obj\Debug\net9.0\In-Class_assignment.AssemblyInfoInputs.cache
+C:\Users\Jessica L\In-Class_assignment\obj\Debug\net9.0\In-Class_assignment.AssemblyInfo.cs
+C:\Users\Jessica L\In-Class_assignment\obj\Debug\net9.0\In-Class_assignment.csproj.CoreCompileInputs.cache
+C:\Users\Jessica L\In-Class_assignment\obj\Debug\net9.0\In-Class_assignment.dll
+C:\Users\Jessica L\In-Class_assignment\obj\Debug\net9.0\refint\In-Class_assignment.dll
+C:\Users\Jessica L\In-Class_assignment\obj\Debug\net9.0\In-Class_assignment.pdb
+C:\Users\Jessica L\In-Class_assignment\obj\Debug\net9.0\In-Class_assignment.genruntimeconfig.cache
+C:\Users\Jessica L\In-Class_assignment\obj\Debug\net9.0\ref\In-Class_assignment.dll
